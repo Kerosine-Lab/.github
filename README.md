@@ -7,7 +7,7 @@
 
 **Independent game lab distilling pure, uncut adrenaline.**
 
-From quick, bite-sized mobile sessions to heavy, atmospheric projects like the dark psychological horror ***OFF THE METER*** on PC and Mac.  
+From deeply engaging mobile games built to pull you in for hours to heavy, atmospheric projects like the dark psychological horror ***OFF THE METER*** on PC and Mac.  
 **Zero ads. Zero forced sign-ups. Zero tracking. Just games that respect your time and leave a mark.**
 
 <p>
@@ -29,14 +29,14 @@ From quick, bite-sized mobile sessions to heavy, atmospheric projects like the d
 ## // THE MANIFESTO
 
 We don't build conveyor-belt products to feed retention charts.  
-We don't lock gameplay behind accounts, interrupt a move with a banner, or harvest data in the background.
+We don't lock gameplay behind accounts, interrupt the flow with a banner, or harvest data in the background.
 
-**Kerosine Lab** is a space for raw ideas and genre experiments—built lean, stripped of filler, and focused strictly on **feel and atmosphere**.
+**Kerosine Lab** is a space for raw ideas and genre experiments—built lean, stripped of filler, and focused strictly on **gameplay, grip, and atmosphere**.
 
 - **No friction** — launch and play immediately.
-- **No mid-game noise** — zero ads breaking the flow.
+- **No mid-game noise** — zero ads breaking the immersion.
 - **No surveillance** — privacy-first by default.
-- **No single-genre box** — arcade runs today, psychological horror tomorrow.
+- **No single-genre box** — from addictive arcade & survival loops to psychological horror.
 
 ---
 
@@ -45,8 +45,8 @@ We don't lock gameplay behind accounts, interrupt a move with a banner, or harve
 | Project | Platform | Type | Status |
 | :--- | :--- | :--- | :--- |
 | **OFF THE METER** | `PC` `Mac` | Dark Psychological Driving Horror | `Early Alpha` |
-| **Wobblox** | `Android` | Short-Session Arcade | `Beta` |
-| **Floppy Tower** | `Android` | Short-Session Arcade | `Beta` |
+| **Wobblox** | `Android` | Arcade | `Beta` |
+| **Floppy Tower** | `Android` | Arcade | `Beta` |
 | **DProtect: Survivor** | `Android` | Arcade / Survival | `Beta` |
 
 > *Projects evolve fast. Current builds, early tests, and devlogs live on [kerosinelab.com](https://kerosinelab.com) and [Telegram](https://t.me/kerosinelab).*
@@ -56,7 +56,7 @@ We don't lock gameplay behind accounts, interrupt a move with a banner, or harve
 ## // WHAT WE SHIP
 
 - **Desktop / Atmospheric (`Labs`)** — slow-burn, heavy, narrative-driven experiences where sound, tension, and pacing do the heavy lifting. *First benchmark: **OFF THE METER**.*
-- **Mobile (`Arcade`)** — sharp, single-session games engineered to hit hard in a couple of minutes without wasting a second of your attention.
+- **Mobile (`Arcade`)** — sharp, high-replayability games engineered to hook you immediately and keep pulling you back in for hours.
 
 ---
 
